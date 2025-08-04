@@ -1,0 +1,12 @@
+[
+  {
+    "driver_id": "driver1",
+    "timestamp": "2025-07-31T10:00:00Z",
+    "amount": 100.0
+  },
+  {
+    "driver_id": "driver2",
+    "timestamp": "2025-07-31T11:00:00Z",
+    "amount": 200.0
+  }
+]
